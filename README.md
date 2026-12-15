@@ -1,4 +1,4 @@
-# 🍎 VivaBem - Plataforma de Acompanhamento Alimentar
+# VivaBem - Plataforma de Acompanhamento Alimentar
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Node](https://img.shields.io/badge/node-%3E%3D%2014.0.0-brightgreen.svg)
@@ -6,7 +6,7 @@
 
 > Sistema completo de acompanhamento e análise alimentar desenvolvido com JavaScript e Programação Orientada a Objetos
 
-## 📋 Índice
+## Índice
 
 - [Sobre o Projeto](#-sobre-o-projeto)
 - [Demonstração](#-demonstração)
@@ -24,17 +24,17 @@
 
 ---
 
-## 🎯 Sobre o Projeto
+## Sobre o Projeto
 
 O **VivaBem** é uma plataforma web desenvolvida como projeto final da disciplina de **Programação Orientada a Objetos (POO)** com JavaScript. O sistema permite que usuários registrem suas refeições, recebam análises personalizadas baseadas em seu perfil e acompanhem sua evolução alimentar ao longo do tempo.
 
-### 🎓 Objetivos Acadêmicos
+### Objetivos Acadêmicos
 
 - Demonstrar aplicação prática dos **4 pilares da POO**:
-  - ✅ **Encapsulamento**: Atributos privados com getters/setters
-  - ✅ **Herança**: Especialização de usuários (Comum, Diabético, Atleta)
-  - ✅ **Polimorfismo**: Análises diferentes por tipo de usuário
-  - ✅ **Abstração**: Separação de responsabilidades em camadas
+  - **Encapsulamento**: Atributos privados com getters/setters
+  - **Herança**: Especialização de usuários (Comum, Diabético, Atleta)
+  - **Polimorfismo**: Análises diferentes por tipo de usuário
+  - **Abstração**: Separação de responsabilidades em camadas
 
 - Implementar arquitetura **MVC** (Model-View-Controller)
 - Utilizar **ES6+ Modules** e boas práticas de código
@@ -42,7 +42,7 @@ O **VivaBem** é uma plataforma web desenvolvida como projeto final da disciplin
 
 ---
 
-## 🖼️ Demonstração
+## Demonstração
 
 ### Tela de Login
 Sistema de autenticação simples e intuitivo.
@@ -68,37 +68,37 @@ Estatísticas completas e recomendações personalizadas.
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-### 👤 Gestão de Usuários
-- ✅ Cadastro com informações pessoais (nome, idade, peso, altura)
-- ✅ Sistema de login por email ou nome
-- ✅ Três perfis de usuário: Comum, Diabético e Atleta
-- ✅ Cálculo automático de IMC
-- ✅ Gestão de restrições alimentares
+### Gestão de Usuários
+- Cadastro com informações pessoais (nome, idade, peso, altura)
+- Sistema de login por email ou nome
+- Três perfis de usuário: Comum, Diabético e Atleta
+- Cálculo automático de IMC
+- Gestão de restrições alimentares
 
-### 🍽️ Registro de Refeições
-- ✅ Adicionar múltiplos alimentos por refeição
-- ✅ 6 tipos de refeição (Café da manhã, Almoço, Jantar, etc.)
-- ✅ Registro de quantidade e horário
-- ✅ **Análise automática** após cada registro
+### Registro de Refeições
+- Adicionar múltiplos alimentos por refeição
+- 6 tipos de refeição (Café da manhã, Almoço, Jantar, etc.)
+- Registro de quantidade e horário
+- **Análise automática** após cada registro
 
-### 📊 Análises Inteligentes
-- ✅ **Análise por Refeição**: Feedback imediato com status (adequada/moderada/inadequada)
-- ✅ **Análise Diária**: Índice de qualidade (0-100) com pontos positivos e negativos
-- ✅ **Análise Semanal**: Evolução dos últimos 7 dias
-- ✅ **Análise Mensal**: Estatísticas de 30 dias
-- ✅ **Recomendações Personalizadas**: Baseadas no tipo de usuário e comportamento
+### Análises Inteligentes
+- **Análise por Refeição**: Feedback imediato com status (adequada/moderada/inadequada)
+- **Análise Diária**: Índice de qualidade (0-100) com pontos positivos e negativos
+- **Análise Semanal**: Evolução dos últimos 7 dias
+- **Análise Mensal**: Estatísticas de 30 dias
+- **Recomendações Personalizadas**: Baseadas no tipo de usuário e comportamento
 
-### 📈 Acompanhamento
-- ✅ Dashboard com estatísticas em tempo real
-- ✅ Histórico completo de refeições
-- ✅ Gráficos de evolução semanal
-- ✅ Exportação de dados em JSON
+### Acompanhamento
+- Dashboard com estatísticas em tempo real
+- Histórico completo de refeições
+- Gráficos de evolução semanal
+- Exportação de dados em JSON
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ### Backend
 - **Node.js** (v14+)
@@ -121,7 +121,7 @@ Estatísticas completas e recomendações personalizadas.
 
 ---
 
-## 🏗️ Arquitetura POO
+## Arquitetura POO
 
 ### Diagrama de Classes
 
@@ -142,7 +142,7 @@ Estatísticas completas e recomendações personalizadas.
 
 ### Hierarquia de Classes
 
-#### 🔹 Models
+#### Models
 
 **Usuario** (Classe Base)
 ```javascript
@@ -176,19 +176,19 @@ class Refeicao {
 }
 ```
 
-#### 🔹 Controllers
+#### Controllers
 
 - **UsuarioController**: Gerencia cadastro, login e perfil
 - **RefeicaoController**: Gerencia CRUD de refeições
 - **AnaliseController**: Gera análises e recomendações
 
-#### 🔹 Services
+#### Services
 
 - **db.js**: Abstração do sistema de persistência com node-localstorage
 
 ---
 
-## 📦 Instalação
+## Instalação
 
 ### Pré-requisitos
 
@@ -230,7 +230,7 @@ npm run dev
 
 ---
 
-## 🚀 Uso
+## Uso
 
 ### 1. Criar uma Conta
 
@@ -264,7 +264,7 @@ npm run dev
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 vivabem/
@@ -319,7 +319,7 @@ vivabem/
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Usuários
 
@@ -358,9 +358,9 @@ vivabem/
 
 ---
 
-## 👥 Tipos de Usuário
+## Tipos de Usuário
 
-### 🙂 Usuário Comum
+### Usuário Comum
 
 **Objetivo**: Alimentação equilibrada e saudável
 
@@ -384,7 +384,7 @@ Status: Adequada ✅
 
 ---
 
-### 💉 Usuário Diabético
+### Usuário Diabético
 
 **Objetivo**: Controle glicêmico rigoroso
 
@@ -395,10 +395,10 @@ Status: Adequada ✅
 - Incluir fibras em todas refeições
 
 **Recomendações**:
-- 🚫 EVITE: açúcares, doces, refrigerantes
-- ✓ PRIORIZE: arroz integral, aveia, quinoa
-- ✓ Proteínas em todas refeições
-- ✓ Aumente consumo de fibras
+- EVITE: açúcares, doces, refrigerantes
+- PRIORIZE: arroz integral, aveia, quinoa
+- Proteínas em todas refeições
+- Aumente consumo de fibras
 
 **Exemplo de Análise**:
 ```
@@ -410,7 +410,7 @@ Status: Inadequada ❌
 
 ---
 
-### 💪 Usuário Atleta (Hipertrofia)
+### Usuário Atleta (Hipertrofia)
 
 **Objetivo**: Ganho de massa muscular
 
@@ -421,10 +421,10 @@ Status: Inadequada ❌
 - Frequência de 5-6 refeições/dia
 
 **Recomendações**:
-- 💪 Meta de proteína: 140g/dia (exemplo para 70kg)
-- ✓ Faça 5-6 refeições por dia
-- ✓ Priorize: frango, carne, peixe, ovos, whey
-- ⚠️ EVITE déficit calórico
+- Meta de proteína: 140g/dia (exemplo para 70kg)
+- Faça 5-6 refeições por dia
+- Priorize: frango, carne, peixe, ovos, whey
+- EVITE déficit calórico
 
 **Exemplo de Análise**:
 ```
@@ -437,7 +437,7 @@ Status: Adequada ✅
 
 ---
 
-## 🎨 Design e UX
+## Design e UX
 
 ### Princípios de Design
 
@@ -460,13 +460,13 @@ Status: Adequada ✅
 
 | Status | Cor | Significado |
 |--------|-----|-------------|
-| ✅ Adequada | Verde | Atende maioria das recomendações |
-| ⚠️ Moderada | Laranja | Possui pontos positivos e alertas |
-| ❌ Inadequada | Vermelho | Viola restrições ou contraria objetivos |
+| Adequada | Verde | Atende maioria das recomendações |
+| Moderada | Laranja | Possui pontos positivos e alertas |
+| Inadequada | Vermelho | Viola restrições ou contraria objetivos |
 
 ---
 
-## 🧪 Testando o Sistema
+## Testando o Sistema
 
 ### Fluxo de Teste Recomendado
 
@@ -502,7 +502,7 @@ Resultado: Status Inadequada ❌
 
 ---
 
-## 📊 Demonstração de POO
+## Demonstração de POO
 
 ### Encapsulamento
 ```javascript
@@ -581,7 +581,7 @@ export class Usuario {
 
 ---
 
-## 🤝 Contribuindo
+## Contribuindo
 
 Contribuições são bem-vindas! Siga os passos:
 
@@ -600,20 +600,20 @@ Contribuições são bem-vindas! Siga os passos:
 
 ---
 
-## 📝 Licença
+## Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
-## 👨‍💻 Autores
+## Autores
 
 - **Felipe Silva** - *Dev full stack* - [GitHub](https://github.com/Felipe-Silva7)
 - **Maria da Consolação** - *Designer* - [GitHub](https://github.com/jahahshz5-hash)
 
 ---
 
-## 📞 Contato
+## Contato
 
 - Email: fs0987145@gmail.com
 - LinkedIn: [Felipe Silva](www.linkedin.com/in/felipe-silva-backend)
@@ -623,6 +623,6 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 <div align="center">
 
-[⬆ Voltar ao topo](#-vivabem---plataforma-de-acompanhamento-alimentar)
+[ Voltar ao topo](#vivabem---plataforma-de-acompanhamento-alimentar)
 
 </div>
